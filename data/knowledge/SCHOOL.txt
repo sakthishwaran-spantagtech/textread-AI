@@ -1,0 +1,58 @@
+SCHOOL KNOWLEDGE BASE
+======================
+
+GREEN VALLEY MATRICULATION SCHOOL
+---------------------------------
+- Location: Coimbatore
+- Established: 2005
+- Board: State Board
+- Principal: Mrs. Lakshmi Priya
+- Total Students: 1850
+- Total Teachers: 95
+- Classes Available: LKG to 12th
+- Facilities: Smart Classrooms, Computer Lab, Library, Playground
+- Contact: 0422-2456789
+- Email: info@greenvalleyschool.com
+- Rating: 4.5/5
+
+SUNRISE PUBLIC SCHOOL
+----------------------
+- Location: Chennai
+- Established: 2010
+- Board: CBSE
+- Principal: Mr. Ramesh Kumar
+- Total Students: 2200
+- Total Teachers: 120
+- Classes Available: Pre-KG to 12th
+- Facilities: AC Classrooms, Robotics Lab, Transport, Sports Academy
+- Contact: 044-27894561
+- Email: contact@sunrisepublicschool.com
+- Rating: 4.6/5
+
+BHARATHI VIDYALAYA SCHOOL
+--------------------------
+- Location: Madurai
+- Established: 1998
+- Board: Matriculation
+- Principal: Mrs. Geetha Ravi
+- Total Students: 1600
+- Total Teachers: 80
+- Classes Available: UKG to 12th
+- Facilities: Science Lab, Digital Library, Indoor Stadium
+- Contact: 0452-2678901
+- Email: admin@bharathividyalaya.com
+- Rating: 4.4/5
+
+OXFORD INTERNATIONAL SCHOOL
+----------------------------
+- Location: Bangalore
+- Established: 2015
+- Board: ICSE
+- Principal: Dr. Arun Joseph
+- Total Students: 1400
+- Total Teachers: 70
+- Classes Available: Nursery to 12th
+- Facilities: Swimming Pool, AI Lab, Hostel, Smart Campus
+- Contact: 080-45671234
+- Email: support@oxfordinternationalschool.com
+- Rating: 4.7/5

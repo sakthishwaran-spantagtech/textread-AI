@@ -1,0 +1,21 @@
+EMPLOYEE 1
+Name: Kalai
+Role: Embedded Engineer
+Location: Coimbatore
+Salary: 30000
+
+------------------------
+
+EMPLOYEE 2
+Name: Sivaash
+Role: PCB Designer
+Location: Bangalore
+Salary: 100000
+
+------------------------
+
+EMPLOYEE 3
+Name: Harish
+Role: Firmware Engineer
+Location: Chennai
+Salary: 100000

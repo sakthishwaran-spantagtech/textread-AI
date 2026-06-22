@@ -1,0 +1,46 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+spring:
+  application:
+    name: ai-knowledge-base
+
+  jackson:
+    serialization:
+      indent-output: true
+
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+ollama:
+  base-url: http://localhost:11434
+  model: tinyllama
+  endpoint: /api/generate
+  timeout-seconds: 180
+  temperature: 0.1
+  num-predict: 512
+
+knowledge:
+  # Base directory where knowledge files are stored
+  base-path: ./data/knowledge
+  # Legacy single-extension setting (kept for compatibility; actual filtering uses SUPPORTED_EXTENSIONS in repository)
+  file-extension: .txt
+  # Maximum characters of context sent to the LLM
+  # Increase if your model supports a larger context window
+  max-context-chars: 12000
+
+cors:
+  allowed-origins: http://localhost:3000,http://localhost:5173
+
+logging:
+  level:
+    root: INFO
+    com.aikb: DEBUG
+    org.springframework.web: INFO
+
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"

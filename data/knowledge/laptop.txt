@@ -1,0 +1,67 @@
+LAPTOPS KNOWLEDGE BASE
+=======================
+
+DELL XPS 15 (2024 MODEL)
+- Processor: Intel Core i7-13700H, 14 cores
+- RAM: 16GB DDR5, upgradable to 64GB
+- Storage: 512GB NVMe SSD
+- Display: 15.6 inch 3.5K OLED touch display
+- Graphics: NVIDIA GeForce RTX 4060 6GB
+- Battery: 86Wh, around 10 hours of usage
+- Weight: 1.86 kg
+- Price: 165000 INR
+- Warranty: 1 year onsite warranty from Dell India
+- Ports: 2x Thunderbolt 4, 1x USB-C 3.2, SD card reader, headphone jack
+- Best for: developers, content creators, video editors
+
+MACBOOK PRO 14 INCH M3 PRO
+- Processor: Apple M3 Pro chip with 12-core CPU
+- RAM: 18GB unified memory
+- Storage: 512GB SSD
+- Display: 14.2 inch Liquid Retina XDR display, 120Hz
+- Battery: up to 18 hours of usage
+- Weight: 1.61 kg
+- Price: 199900 INR
+- Warranty: 1 year limited warranty, AppleCare+ optional
+- Ports: 3x Thunderbolt 4, HDMI, SD card reader, MagSafe 3
+- Best for: software engineers, designers, professional video editors
+
+LENOVO THINKPAD X1 CARBON GEN 11
+- Processor: Intel Core i7-1365U vPro
+- RAM: 16GB LPDDR5
+- Storage: 1TB NVMe SSD
+- Display: 14 inch 2.8K OLED display
+- Battery: 57Wh, around 12 hours
+- Weight: 1.12 kg
+- Price: 175000 INR
+- Warranty: 3 years onsite premier support
+- Ports: 2x Thunderbolt 4, 2x USB-A, HDMI 2.0b
+- Best for: business professionals, executives, frequent travellers
+
+HP PAVILION 15 (BUDGET)
+- Processor: AMD Ryzen 5 7530U
+- RAM: 8GB DDR4
+- Storage: 512GB SSD
+- Display: 15.6 inch Full HD IPS
+- Battery: around 8 hours of usage
+- Weight: 1.75 kg
+- Price: 58000 INR
+- Warranty: 1 year onsite
+- Best for: students, home users, basic office work
+
+ASUS ROG STRIX G16 (GAMING)
+- Processor: Intel Core i9-13980HX
+- RAM: 32GB DDR5
+- Storage: 1TB NVMe SSD
+- Display: 16 inch QHD+ 240Hz
+- Graphics: NVIDIA RTX 4070 8GB
+- Battery: 90Wh
+- Weight: 2.50 kg
+- Price: 215000 INR
+- Best for: gamers, 3D artists, heavy multitasking
+
+GENERAL NOTES
+- All laptops listed above are available at authorized retail stores in India.
+- EMI options are available on all major credit cards.
+- Extended warranty can be purchased for an additional fee.
+- Student discounts are available on Dell, Apple, and Lenovo.
